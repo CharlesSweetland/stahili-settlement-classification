@@ -1,0 +1,122 @@
+urban_cluster_id,urban_area,type,county,cells,buildings,population,lat,lon
+96.0,Nairobi,urban_centre,Nairobi,170,1143165,7675357,-1.26869,36.84485
+112.0,Mombasa,urban_centre,Mombasa,32,220596,1395340,-4.0213,39.66949
+81.0,Kisumu,urban_centre,Kisumu,14,100195,394328,-0.08604,34.7743
+66.0,Nakuru,urban_centre,Nakuru,10,71557,375984,-0.28422,36.08328
+28.0,Eldoret,urban_centre,Uasin Gishu,10,66031,287149,0.51706,35.27216
+19.0,Thika,urban_centre,Kiambu,8,32715,245671,-1.05149,37.09039
+105.0,Garissa,urban_centre,Garissa,5,41053,196695,-0.4518,39.65082
+79.0,Kisii,urban_centre,Kisii,10,68394,156431,-0.65951,34.76487
+98.0,Limuru,urban_centre,Kiambu,11,58931,119427,-1.1399,36.64523
+119.0,Malindi,urban_centre,Kilifi,5,19801,106045,-3.21253,40.11319
+24.0,Kitale,urban_centre,Trans Nzoia,5,27188,104789,1.02801,34.99721
+49.0,Lodwar,urban_centre,Turkana,3,20632,98254,3.11321,35.60243
+107.0,Mandera,urban_centre,Mandera,2,17422,95500,3.93535,41.86063
+37.0,Bungoma,urban_centre,Bungoma,3,24451,89149,0.57736,34.55756
+111.0,Ukunda,urban_centre,Kwale,5,21233,86909,-4.2855,39.56676
+48.0,Wajir,urban_centre,Wajir,3,33451,80332,1.74711,40.05497
+4.0,Meru,urban_centre,Meru,3,16911,69763,0.04402,37.64986
+117.0,Kilifi,urban_centre,Kilifi,2,12286,67263,-3.63077,39.85516
+1.0,Turkana (unnamed),urban_centre,Turkana,3,32415,64436,3.75869,34.82185
+62.0,Narok,urban_centre,Narok,3,16566,63081,-1.08519,35.87349
+108.0,Burji Manyatta,urban_town,Marsabit,1,8127,61496,3.52419,39.06358
+106.0,Hola,urban_town,Tana River,1,5563,61472,-1.49634,40.03453
+55.0,Kamulu,urban_centre,Machakos,3,14410,61186,-1.2787,37.09481
+3.0,Isiolo,urban_town,Isiolo,1,9078,56701,0.34719,37.5866
+11.0,Nyeri,urban_centre,Nyeri,3,18649,55504,-0.43007,36.95972
+17.0,Nanyuki,urban_centre,Laikipia,3,14609,54734,0.01182,37.07346
+50.0,Marsabit,urban_town,Marsabit,1,7681,50958,2.3348,37.98544
+46.0,Kakamega,urban_centre,Kakamega,2,12437,50084,0.28669,34.76019
+56.0,Machakos,urban_centre,Machakos,3,14774,48882,-1.51734,37.26695
+63.0,Migori,urban_centre,Migori,3,20742,48375,-1.07021,34.47
+23.0,Embu,urban_centre,Embu,3,12728,47089,-0.53594,37.45672
+8.0,Maralal,urban_town,Samburu,1,6707,44483,1.09414,36.70537
+44.0,Busia,urban_centre,Busia,3,33101,42514,0.46332,34.10084
+73.0,Gilgil,urban_town,Nakuru,2,9989,40884,-0.49868,36.31913
+15.0,Kerugoya,urban_town,Kirinyaga,1,5991,40817,-0.49845,37.27203
+59.0,Voi,urban_centre,Taita Taveta,3,14082,40548,-3.38821,38.56894
+72.0,Golfclub,urban_town,Nakuru,2,8094,38937,-0.71322,36.4377
+84.0,Chavakali,urban_centre,Vihiga,3,15370,38321,0.10068,34.72259
+6.0,Kaathene,urban_town,Meru,1,6203,37635,0.23141,37.94016
+97.0,Kiserian,urban_town,Kajiado,1,7413,34482,-1.43744,36.68608
+120.0,Mariakani,urban_town,Kwale,1,6792,33278,-3.87038,39.47542
+0.0,Kakuma Town,urban_town,Turkana,1,10739,31153,3.71417,34.85564
+65.0,Pipeline,urban_town,Nakuru,2,9951,30287,-0.3337,36.14792
+80.0,Kericho,urban_town,Kericho,1,7491,29882,-0.35983,35.28259
+32.0,Kapsabet,urban_town,Nandi,2,10029,27618,0.20083,35.0976
+104.0,Kajiado,urban_town,Kajiado,1,5290,27012,-1.83967,36.79382
+16.0,Chuka,urban_centre,Tharaka,3,14343,26898,-0.32732,37.65573
+41.0,Mumias,urban_town,Kakamega,2,8397,26245,0.33007,34.49009
+68.0,Njoro,urban_town,Nakuru,1,7675,25122,-0.33386,35.94531
+118.0,Watamu,urban_town,Kilifi,2,6249,24603,-3.35339,40.01154
+75.0,Kayole,urban_town,Nakuru,1,7133,23959,-0.75423,36.46888
+25.0,Kapenguria,urban_town,West Pokot,1,6304,23946,1.25712,35.09543
+64.0,Isebania,urban_centre,Migori,2,16439,23351,-1.2445,34.47942
+18.0,Kenol,urban_town,Murang'a,2,8901,23139,-0.93306,37.11995
+92.0,Homa Bay,urban_town,Homa Bay,1,7987,22596,-0.53566,34.45017
+9.0,Karatina,urban_town,Nyeri,2,8914,22137,-0.48164,37.12821
+34.0,Malaba,urban_centre,Busia,3,13781,21805,0.63573,34.27103
+14.0,Murang'a,urban_town,Murang'a,1,6289,21441,-0.72868,37.15219
+67.0,Egerton,urban_town,Nakuru,2,7343,20940,-0.37287,35.93743
+42.0,Siaya,urban_town,Siaya,2,9452,20435,0.05558,34.28744
+71.0,Teachers,urban_town,Nakuru,1,5539,20288,-0.28589,36.1667
+61.0,Loitokitok,urban_town,Kajiado,1,4857,19973,-2.92867,37.50559
+10.0,Kirinyaga (unnamed),urban_town,Kirinyaga,1,4817,19670,-0.47709,37.23782
+77.0,Nyamira,urban_centre,Nyamira,2,11563,19455,-0.55949,34.92913
+69.0,Molo,urban_town,Nakuru,1,5367,19295,-0.24471,35.7387
+60.0,Taveta,urban_town,Taita Taveta,1,5013,19284,-3.39624,37.67209
+47.0,Mukumu,urban_town,Kakamega,2,8639,19258,0.20767,34.75755
+35.0,Kimilili,urban_town,Bungoma,1,5102,18607,0.78868,34.72286
+93.0,Rongo,urban_town,Migori,1,6765,18028,-0.76072,34.59514
+74.0,Junction 1,urban_town,Nakuru,1,5217,17721,-0.77224,36.4337
+57.0,Kitui,urban_town,Kitui,1,4466,16975,-1.36227,38.01827
+2.0,Bondo,urban_town,Siaya,1,5604,16597,-0.09228,34.27727
+22.0,Thiba,urban_town,Kirinyaga,1,6869,16481,-0.67931,37.3494
+78.0,Oyugis,urban_town,Homa Bay,1,7399,16236,-0.51008,34.73096
+54.0,Tala,urban_town,Machakos,1,4117,15946,-1.26949,37.31533
+83.0,Luanda,urban_town,Vihiga,1,5957,15784,0.02961,34.59558
+7.0,Nyahururu,urban_town,Nyandarua,2,6552,15635,0.03847,36.35833
+99.0,Githunguri,urban_town,Kiambu,1,6428,15272,-1.06551,36.77513
+94.0,Suneka,urban_town,Kisii,1,6029,14771,-0.68736,34.71407
+103.0,Mai Mahiu,urban_town,Kiambu,1,2714,14612,-0.97751,36.59152
+113.0,Kidzumo,urban_town,Kwale,1,5344,14575,-4.19479,39.58793
+90.0,Keroka,urban_town,Kisii,1,7719,14552,-0.778,34.94479
+5.0,Nkubu,urban_town,Meru,1,4486,14535,-0.06682,37.65976
+29.0,Iten,urban_town,Elgeyo-Marakwet,1,6183,14361,0.66977,35.50739
+45.0,Webuye,urban_town,Bungoma,1,4429,13907,0.60975,34.77558
+102.0,Ndumberi,urban_town,Kiambu,1,5769,13862,-1.14565,36.79664
+36.0,Chwele,urban_town,Bungoma,1,4864,12821,0.73785,34.57047
+82.0,Siriba,urban_town,Kisumu,1,4021,12393,-0.00973,34.59439
+31.0,Eldama Ravine,urban_town,Baringo,1,5475,12306,0.05053,35.73458
+13.0,Kangaru,urban_town,Kirinyaga,1,3982,12249,-0.63543,37.2579
+91.0,Keboba,urban_town,Kisii,1,5118,12229,-0.73383,34.85273
+85.0,Vihiga,urban_town,Vihiga,1,4656,12011,0.0428,34.72399
+70.0,Bahati North,urban_town,Nakuru,1,4623,12004,-0.16567,36.12321
+76.0,Kendu Bay,urban_town,Homa Bay,1,4270,12000,-0.36784,34.65356
+95.0,Bomet,urban_town,Bomet,1,4664,11662,-0.77718,35.32949
+33.0,Kabarnet,urban_town,Baringo,1,4903,10997,0.48139,35.7455
+122.0,Gongoni,urban_town,Kilifi,1,3336,10854,-3.04072,40.13795
+27.0,Kiminini,urban_town,Trans Nzoia,1,4334,10811,0.89499,34.93464
+86.0,Rabour,urban_town,Kisumu,1,4269,10518,-0.15981,34.83443
+38.0,Bungoma (unnamed),urban_town,Bungoma,1,4451,10245,0.62289,34.52053
+21.0,Gatundu,urban_town,Kiambu,1,5064,10120,-1.01245,36.90366
+101.0,Kambaa,urban_town,Kiambu,1,5922,10074,-1.08358,36.73997
+26.0,Moi's Bridge,urban_town,Uasin Gishu,1,4400,10044,0.88535,35.11969
+100.0,Ikinu,urban_town,Kiambu,1,5423,9675,-1.10614,36.79746
+116.0,Kwale,urban_town,Kwale,1,3074,9287,-4.16991,39.461
+87.0,Ahero,urban_town,Kisumu,1,4045,9116,-0.16449,34.9274
+20.0,Kiambu (unnamed),urban_town,Kiambu,1,4425,9056,-0.99553,36.96189
+51.0,Makindu,urban_town,Makueni,1,2870,9029,-2.28504,37.83009
+30.0,Matunda,urban_town,Kakamega,1,4333,8883,0.82622,35.12961
+58.0,Wote,urban_town,Makueni,1,2694,8594,-1.77885,37.61861
+53.0,Emali,urban_town,Kajiado,1,2778,8444,-2.08987,37.47409
+110.0,Bomani,urban_town,Kwale,1,3537,8129,-4.47085,39.46969
+12.0,Sagana,urban_town,Kirinyaga,1,3038,7968,-0.67249,37.21102
+40.0,Ugunja,urban_town,Siaya,1,4302,7934,0.18315,34.28593
+89.0,Kenyenya,urban_town,Kisii,1,4718,7905,-0.88642,34.73155
+88.0,Kisii (unnamed),urban_town,Kisii,1,4919,7662,-0.9091,34.78928
+52.0,Kibwezi,urban_town,Makueni,1,2532,7282,-2.41056,37.96707
+43.0,Khwisero,urban_town,Kakamega,1,3911,5878,0.16778,34.5881
+114.0,Galu,urban_town,Kwale,1,1746,3724,-4.35408,39.56336
+121.0,Lamu,urban_town,Lamu,1,2724,3602,-2.26304,40.90652
+39.0,Lwakhakha,urban_town,Bungoma,1,3668,1,0.80667,34.37521

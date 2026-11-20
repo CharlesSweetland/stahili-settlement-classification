@@ -1,0 +1,70 @@
+{
+  "dense": {
+    "measure": "footprint_share",
+    "threshold": 0.0492034063985258,
+    "f1": 0.7626514611546685,
+    "precision": 0.8081570996978852,
+    "recall": 0.7219973009446694,
+    "cells_by_population": 741,
+    "cells_by_buildings": 662,
+    "tried": {
+      "bldg_per_km2": {
+        "threshold": 721.8205121787026,
+        "f1": 0.6975354742345032,
+        "precision": 0.7809364548494984,
+        "recall": 0.6302294197031039,
+        "cells_by_population": 741,
+        "cells_by_buildings": 598
+      },
+      "footprint_share": {
+        "threshold": 0.0492034063985258,
+        "f1": 0.7626514611546685,
+        "precision": 0.8081570996978852,
+        "recall": 0.7219973009446694,
+        "cells_by_population": 741,
+        "cells_by_buildings": 662
+      }
+    }
+  },
+  "moderate": {
+    "measure": "bldg_per_km2",
+    "threshold": 184.7981527698984,
+    "f1": 0.8720238095238095,
+    "precision": 0.8872335271317829,
+    "recall": 0.8573267790262172,
+    "cells_by_population": 8544,
+    "cells_by_buildings": 8256,
+    "tried": {
+      "bldg_per_km2": {
+        "threshold": 184.7981527698984,
+        "f1": 0.8720238095238095,
+        "precision": 0.8872335271317829,
+        "recall": 0.8573267790262172,
+        "cells_by_population": 8544,
+        "cells_by_buildings": 8256
+      },
+      "footprint_share": {
+        "threshold": 0.00783659921615806,
+        "f1": 0.8659026121356682,
+        "precision": 0.8608444187391556,
+        "recall": 0.8710205992509363,
+        "cells_by_population": 8544,
+        "cells_by_buildings": 8645
+      }
+    }
+  },
+  "people_per_building": {
+    "dense": 4.544702801390802,
+    "moderate": 1.7696829288018372,
+    "all": 2.289845356934248
+  },
+  "urban_centre_min_buildings": 11002,
+  "town_min_buildings": 2825,
+  "targets": {
+    "dense_pop_per_km2": 1500,
+    "moderate_pop_per_km2": 300,
+    "urban_centre_min_pop": 50000,
+    "town_min_pop": 5000
+  },
+  "cells_used": 75552
+}
